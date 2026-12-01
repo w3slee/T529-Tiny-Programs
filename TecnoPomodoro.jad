@@ -1,0 +1,9 @@
+MIDlet-1: Pomodoro,/icon.png,Pomodoro
+MIDlet-Name: Pomodoro
+MIDlet-Vendor: local
+MIDlet-Version: 1.0
+MIDlet-Jar-URL: TecnoPomodoro.jar
+MIDlet-Jar-Size: 5345
+MicroEdition-Configuration: CLDC-1.0
+MicroEdition-Profile: MIDP-2.0
+
